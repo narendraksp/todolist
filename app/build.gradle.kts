@@ -1,18 +1,18 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
-//    id("com.google.devtools.ksp") version "2.1.20-2.0.1" apply false // Match your Kotlin version
-    }
+    alias(libs.plugins.ksp)
+}
 
 
 android {
-    namespace = "com.example.todolist"
+    namespace = "com.myplanning.todolist"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.todolist"
+        applicationId = "com.myplanning.todolist"
         minSdk = 34
         targetSdk = 37
         versionCode = 1
@@ -54,9 +54,8 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
-//    val roomVersion = "2.8.5"
-//
-//    implementation("androidx.room:room-runtime:$roomVersion")
-//    implementation("androidx.room:room-ktx:$roomVersion") // Coroutines & Flow support
-//    ksp("androidx.room:room-compiler:$roomVersion")
+
+    implementation(libs.androidx.room.runtime)
+    implementation(libs.androidx.room.ktx)
+    ksp(libs.androidx.room.compiler)
 }
