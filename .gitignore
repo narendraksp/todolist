@@ -1,0 +1,56 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK / AAB files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing files and keys
+*.jks
+*.keystore
+keystore.properties
+
+# Google Services
+google-services.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kotlin
+*.class
+.kotlin/
+
+# IntelliJ
+out/
+
+# Native build
+obj/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Crashlytics
+com_crashlytics_build_id
+
+# Android profiling
+*.hprof
